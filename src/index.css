@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-netflix-red: #e50914;
+  --color-netflix-red-hover: #f40612;
+  --color-netflix-bg: #141414;
+  --color-netflix-surface: #181818;
+  --color-netflix-elevated: #232323;
+  --color-netflix-muted: #b3b3b3;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #141414;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #e50914;
+    color: #ffffff;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.netflix-wordmark {
+  font-family: var(--font-display);
+  color: #e50914;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.top10-stroke {
+  font-family: var(--font-display);
+  color: #141414;
+  -webkit-text-stroke: 3.5px #808080;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.8);
+  line-height: 0.82;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

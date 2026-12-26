@@ -1,0 +1,11 @@
+{
+  "name": "Netflix ",
+  "description": "Build a free, fully functional streaming platform with live demonstration and setup su",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
